@@ -4,11 +4,11 @@ I’m a full-stack developer finishing a B.S. in Computer Science at Rutgers Uni
 
 ## Selected work
 
-### [Hair Fix Salon](https://github.com/Koautl/-database-implementation-2026-Robert) · Database engineering project
+### [Hair Fix Salon](https://github.com/Koautl/hair-fix-salon) · Database engineering project
 
 In this two-person academic project, I built the Node.js service and MySQL integration, including server authentication, role-based authorization, dashboards, drill-downs, pagination, incremental ETL, DuckDB reporting, and integrity testing. I fixed a race between simultaneous payment requests; across 30 test rounds, each duplicate pair produced one payment and one duplicate business error. Team evidence includes 100,000 simulated appointments and all 14 regression groups passing.
 
-[Integrity tests](https://github.com/Koautl/-database-implementation-2026-Robert/blob/main/docs/FINAL_INTEGRITY_FIXES.md) · [Payment fix](https://github.com/Koautl/-database-implementation-2026-Robert/commit/b34cf96e46e82de2fe0013ed09a5c69934b8986d)
+[Integrity tests](https://github.com/Koautl/hair-fix-salon/blob/main/docs/FINAL_INTEGRITY_FIXES.md) · [Payment fix](https://github.com/Koautl/hair-fix-salon/commit/b34cf96e46e82de2fe0013ed09a5c69934b8986d)
 
 ### [Simply Site Up](https://simplysiteup.com) · Co-Founder & Lead Developer
 
